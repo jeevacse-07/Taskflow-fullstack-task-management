@@ -1,0 +1,8 @@
+{
+  "name": "taskflow-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A complete task management application with a Node.js API and responsive frontend.",
+  "scripts": { "start": "node backend/server.js", "test": "node --test backend/server.test.js" },
+  "engines": { "node": ">=18" }
+}
